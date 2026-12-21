@@ -76,6 +76,15 @@ export async function generateEmails() {
     ],
   });
 
+  // Sent in place of a link or code when a disabled user asks to sign in.
+  await generate("accountLocked", {
+    title: "Account locked",
+    greeting: "Hello,",
+    copy: [
+      "Your account has been disabled, so you can't sign in at the moment. Please contact your administrator if you think this is a mistake.",
+    ],
+  });
+
   // Emailed to a case's lead returnee with the link to their anonymous survey page. The survey's name
   // doubles as the eyebrow, since the payload carries no separate phase label.
   await generate("surveyInvitation", {

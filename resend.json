@@ -25,6 +25,10 @@
     "signpostingList": {
       "path": "layouts/signpostingList",
       "templates": ["html", "txt"]
+    },
+    "accountLocked": {
+      "path": "layouts/accountLocked",
+      "templates": ["html", "txt"]
     }
   }
 }
