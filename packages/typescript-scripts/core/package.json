@@ -10,17 +10,17 @@
   "license": "ISC",
   "dependencies": {
     "@rocketmakers/log": "0.1.0",
-    "@rocketmakers/orbit-template-http-repository": "3.1.9",
-    "@rocketmakers/shell": "0.2.5",
-    "@rocketmakers/shell-executor": "0.2.5",
+    "@rocketmakers/orbit-template-http-repository": "3.1.17",
+    "@rocketmakers/shell": "0.2.12",
+    "@rocketmakers/shell-executor": "0.2.12",
     "fs-extra": "11.4.1",
-    "ajv": "8.20.0",
+    "ajv": "8.21.0",
     "handlebars": "4.7.10"
   },
   "devDependencies": {
     "@repo/eslint": "workspace:*",
     "@repo/tsconfig": "workspace:*",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.5",
     "@types/fs-extra": "11.0.4",
     "eslint": "9.39.5",
     "tslib": "2.9.1",
